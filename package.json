@@ -1,0 +1,8 @@
+{
+  "name": "belal-life-os-project-infinity",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node scripts/smoke-test.mjs && node scripts/evidence-test.mjs && node scripts/muscle-test.mjs && node scripts/health-test.mjs && node scripts/studio-test.mjs && node scripts/quality-audit.mjs"
+  }
+}

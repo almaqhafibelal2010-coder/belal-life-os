@@ -1,0 +1,163 @@
+/*
+ * BELAL LIFE OS — MIDNIGHT LUXURY
+ * 1 of 6: design tokens, font and base elements.
+ *
+ * Every colour, size, radius, shadow and duration of the app is defined here.
+ * The other files only use these names, so one change here reaches every page.
+ * Order: tokens, modules, components, shell, dashboard, studio.
+ */
+@font-face {
+  font-family: "Inter";
+  src: url("../fonts/InterVariable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: dark;
+
+  /* Surfaces, from the canvas upwards */
+  --bg: #090D14;
+  --navy: #101927;
+  --surface: #171F2B;
+  --raised: #1D2938;
+  --tint: rgba(181, 190, 202, .045);
+  --tint-2: rgba(181, 190, 202, .09);
+  --active: #243145;
+  --sheet: #1B2637;
+  --sheet-2: #151E2B;
+  --dusk: #1B2A44;
+  --sheen: #D3D9E1;
+  --glass: rgba(9, 13, 20, .72);
+  --scrim: rgba(5, 8, 13, .72);
+
+  /* Text and lines */
+  --text: #F1F0EC;
+  --text-2: #B5BECA;
+  --text-3: #8B98A9;
+  --line: rgba(181, 190, 202, .1);
+  --line-2: rgba(181, 190, 202, .18);
+  --line-3: #66758A;
+
+  /* Accents. Gold marks one thing per view: the active place, focus or the AI. */
+  --gold: #C6A66B;
+  --gold-soft: rgba(198, 166, 107, .12);
+  --gold-line: rgba(198, 166, 107, .38);
+  --blue: #728DAF;
+  --blue-text: #8FA9CA;
+  --blue-soft: rgba(114, 141, 175, .16);
+  --on-accent: #10151D;
+
+  /* States, always shown together with a word or an icon */
+  --ok: #6FB598;
+  --ok-soft: rgba(111, 181, 152, .13);
+  --warn: #D9A05B;
+  --warn-soft: rgba(217, 160, 91, .13);
+  --bad: #D9857E;
+  --bad-soft: rgba(217, 133, 126, .13);
+
+  /* Charts: checked for contrast and colour blindness on --surface */
+  --data-1: #5B8BCB;
+  --data-2: #B98E3C;
+  --data-3: #349C7C;
+  --data-rest: #46566B;
+  --data-before: #7F8EA3;
+  /* One series is silver, the chosen value gold. Colours are only for telling several series apart. */
+  --fill: #A3AEBD;
+  --fill-soft: rgba(181, 190, 202, .1);
+  --grid: rgba(181, 190, 202, .12);
+  /* Calendar: work, teaching, sport, everything else. The name always stands beside it. */
+  --evt-rest: var(--data-1);
+  --evt-work: var(--data-2);
+  --evt-sport: var(--data-3);
+  --evt-teach: #9C82D6;
+
+  /* Muscle page: one gold ramp for direct sets, blue for assisting muscles */
+  --ms-1: #6B5530;
+  --ms-2: #94763F;
+  --ms-3: #C6A66B;
+  --ms-4: #EBD9B0;
+  --ms-direct: #C6A66B;
+  --ms-indirect: #5B8BCB;
+  --ms-none: #46566B;
+
+  /* Type */
+  --sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --fs-12: 12px;
+  --fs-13: 13px;
+  --fs-14: 14px;
+  --fs-15: 15px;
+  --fs-17: 17px;
+  --fs-20: 20px;
+  --fs-24: 24px;
+  --fs-30: 30px;
+  --fs-40: 40px;
+
+  /* Shape, depth and motion */
+  --r-s: 8px;
+  --r-m: 12px;
+  --r-l: 16px;
+  --r-xl: 20px;
+  --shadow-1: inset 0 1px 0 rgba(241, 240, 236, .045), 0 18px 36px -30px rgba(0, 0, 0, .8);
+  --shadow-2: inset 0 1px 0 rgba(241, 240, 236, .04), 0 16px 40px -20px rgba(0, 0, 0, .6);
+  --shadow-3: 0 32px 80px -16px rgba(0, 0, 0, .72);
+  --ease: cubic-bezier(.22, .8, .28, 1);
+  --fast: 140ms;
+  --calm: 280ms;
+
+  /* Layout */
+  --side: 256px;
+  --bar: 64px;
+  --gap: 20px;
+  --page: 1240px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { background: var(--bg); -webkit-text-size-adjust: 100%; scroll-padding-top: calc(var(--bar) + 12px); }
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: radial-gradient(760px 420px at 96% -200px, rgba(198, 166, 107, .07), transparent 100%) no-repeat, radial-gradient(1200px 620px at 52% -200px, #16233A 0%, rgba(22, 35, 58, 0) 100%) no-repeat var(--bg);
+  color: var(--text);
+  font: 400 var(--fs-14)/1.55 var(--sans);
+  font-optical-sizing: auto;
+  -webkit-font-smoothing: antialiased;
+  overflow-wrap: break-word;
+}
+/* A photo chosen under "Darstellung" stays visible, but never fights the text. */
+body.has-lifeos-bg {
+  background: linear-gradient(rgba(9, 13, 20, .8), rgba(9, 13, 20, .9)), var(--lifeos-bg) center / cover fixed no-repeat var(--bg);
+}
+
+h1, h2, h3, h4, p, figure { margin: 0; }
+h1, h2, h3, h4 { color: var(--text); font-weight: 600; letter-spacing: -.015em; text-wrap: balance; }
+h1 { font-size: 32px; line-height: 1.12; letter-spacing: -.024em; }
+h2 { font-size: var(--fs-20); line-height: 1.25; }
+h3 { font-size: var(--fs-15); line-height: 1.35; letter-spacing: -.008em; }
+h4 { font-size: var(--fs-13); line-height: 1.4; letter-spacing: 0; }
+em { font-style: normal; }
+a { color: var(--text); text-decoration-color: var(--line-3); text-underline-offset: 3px; }
+button, input, textarea, select { color: inherit; font: inherit; }
+button { cursor: pointer; }
+svg { display: block; }
+[hidden] { display: none !important; }
+::selection { background: rgba(198, 166, 107, .3); }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+strong, b { font-weight: 600; }
+table { font-variant-numeric: tabular-nums; }
+
+* { scrollbar-width: thin; scrollbar-color: rgba(181, 190, 202, .22) transparent; }
+
+@media (max-width: 800px) {
+  :root { --bar: 56px; --gap: 12px; }
+  body { font-size: var(--fs-15); }
+  body.has-lifeos-bg { background-attachment: scroll; }
+  h1 { font-size: 28px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}
+@media (prefers-contrast: more) {
+  :root { --line: rgba(181, 190, 202, .32); --line-2: rgba(181, 190, 202, .5); --text-3: #B5BECA; }
+}

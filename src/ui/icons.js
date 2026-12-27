@@ -1,0 +1,76 @@
+/**
+ * Shared inline SVG icon registry: one family of line icons on a 24 px grid.
+ * Stroke width, caps and colour come from the stylesheet (.ico, .nav-ico svg …).
+ */
+export const ICONS = {
+  // Places
+  home:'<path d="M4 11 12 4l8 7v8.5a.5.5 0 0 1-.5.5H15v-6H9v6H4.5a.5.5 0 0 1-.5-.5z"/>',
+  spark:'<path d="M11 4c.8 4.4 2.6 6.2 7 7-4.4.8-6.2 2.6-7 7-.8-4.4-2.6-6.2-7-7 4.4-.8 6.2-2.6 7-7z"/><path d="M19 15.5v5M16.5 18h5"/>',
+  calendar:'<rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M8 3v4M16 3v4M3.5 10h17"/>',
+  pulse:'<path d="M12 20s-8-4.7-8-10.5A4.5 4.5 0 0 1 12 6.8a4.5 4.5 0 0 1 8 2.7C20 15.3 12 20 12 20z"/><path d="M4.5 12.5H9l1.5-3 2.5 5 1.5-2h5"/>',
+  activity:'<path d="M3 12h4l3-8 4 16 3-8h4"/>',
+  dumbbell:'<path d="M7 7v10M4 9.5v5M17 7v10M20 9.5v5M7 12h10"/>',
+  body:'<circle cx="12" cy="5" r="2"/><path d="M5 9.5c2.2.7 4.4 1 7 1s4.8-.3 7-1M9.5 10.3 9 21M14.5 10.3 15 21M9.2 15.5h5.6"/>',
+  meal:'<path d="M7 3v18M4 3v4.5a3 3 0 0 0 6 0V3M17 21v-7M17 14c-2 0-3-2-3-5.5S15.5 3 17 3z"/>',
+  moon:'<path d="M20 14.2A8.5 8.5 0 1 1 9.8 4a7 7 0 0 0 10.2 10.2z"/>',
+  scale:'<rect x="3.5" y="3.5" width="17" height="17" rx="4"/><path d="M8 10.5a5.2 5.2 0 0 1 8 0l-2 1.8h-4zM12 12.3l1.2-3"/>',
+  racket:'<path d="M14.5 14.5a6.5 6.5 0 1 0-5 0c1 .4 1.5 1 1.5 2V20a1 1 0 0 0 2 0v-3.5c0-1 .5-1.6 1.5-2z"/><circle cx="19.5" cy="17.5" r="1.5"/>',
+  book:'<path d="M5 5.5A2.5 2.5 0 0 1 7.5 3H19v18H7.5A2.5 2.5 0 0 1 5 18.5z"/><path d="M5 18.5A2.5 2.5 0 0 1 7.5 16H19M9 7.5h6"/>',
+  repeat:'<path d="M4 11V9.5A3.5 3.5 0 0 1 7.5 6H20M17 3l3 3-3 3M20 13v1.5a3.5 3.5 0 0 1-3.5 3.5H4M7 21l-3-3 3-3"/>',
+  flag:'<path d="M6 21V4M6 4.5c4-2 7 2 12 0v9c-5 2-8-2-12 0"/>',
+  notebook:'<rect x="5" y="3" width="14.5" height="18" rx="2.5"/><path d="M9.5 3v18M13 8h3M13 12h3"/>',
+  wallet:'<path d="M4 7.5A2.5 2.5 0 0 1 6.5 5H17v3M4 7.5v9A2.5 2.5 0 0 0 6.5 19h11a2.5 2.5 0 0 0 2.5-2.5v-6A2.5 2.5 0 0 0 17.5 8h-13"/><path d="M16 13.5h.01"/>',
+  bell:'<path d="M6.5 10a5.5 5.5 0 0 1 11 0c0 5 2 6.5 2 6.5h-15s2-1.5 2-6.5zM10 20a2.2 2.2 0 0 0 4 0"/>',
+  trend:'<path d="M4 4v14.5A1.5 1.5 0 0 0 5.5 20H20"/><path d="m8 14.5 3.5-4 3 2.5L20 7"/>',
+  chart:'<path d="M5 20v-7M12 20V5M19 20v-10"/>',
+  review:'<rect x="4" y="4" width="16" height="16" rx="3"/><path d="m8.5 12.2 2.4 2.4 4.6-5"/>',
+  file:'<path d="M6.5 3H14l5 5v11.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 5 19.5v-15A1.5 1.5 0 0 1 6.5 3z"/><path d="M14 3v5h5M9 13h6M9 17h4"/>',
+  layers:'<path d="m12 3.5 8.5 4.5-8.5 4.5L3.5 8z"/><path d="m3.5 12.3 8.5 4.5 8.5-4.5M3.5 16.5l8.5 4.5 8.5-4.5"/>',
+  flask:'<path d="M9 3h6M10 3v6.5L4.8 18a2 2 0 0 0 1.7 3h11a2 2 0 0 0 1.7-3L14 9.5V3M7.5 15h9"/>',
+  link:'<path d="M9.5 14.5 14.5 9.5M11 6.5l1.7-1.7a4 4 0 0 1 5.7 5.7L16.5 12.3M13 17.5l-1.7 1.7a4 4 0 0 1-5.7-5.7l1.9-1.8"/>',
+  image:'<rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 4.5-4 3 2.5L16 11l4.5 4"/>',
+  settings:'<path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/>',
+  more:'<rect x="4" y="4" width="6.5" height="6.5" rx="1.8"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.8"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.8"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.8"/>',
+  // Things
+  water:'<path d="M12 3.5S5.5 10 5.5 14.5a6.5 6.5 0 0 0 13 0C18.5 10 12 3.5 12 3.5z"/>',
+  clock:'<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>',
+  target:'<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4"/>',
+  sun:'<circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/>',
+  orbit:'<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="2.5"/>',
+  compass:'<circle cx="12" cy="12" r="8.5"/><path d="m15.5 8.5-2.2 4.8-4.8 2.2 2.2-4.8z"/>',
+  bookopen:'<path d="M12 6.5C10 4.8 7 4.5 3.5 4.5v14c3.5 0 6.5.3 8.5 2 2-1.7 5-2 8.5-2v-14c-3.5 0-6.5.3-8.5 2zM12 6.5v14"/>',
+  database:'<ellipse cx="12" cy="6" rx="7.5" ry="3"/><path d="M4.5 6v12c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3V6M4.5 12c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3"/>',
+  cloud:'<path d="M7 19a4.5 4.5 0 0 1-.5-9 6 6 0 0 1 11.5 1.5A3.8 3.8 0 0 1 17.5 19z"/>',
+  phone:'<rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M11 18.5h2"/>',
+  user:'<circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c.8-4 3.7-6 7.5-6s6.7 2 7.5 6"/>',
+  lock:'<rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8.5 10.5V7.5a3.5 3.5 0 0 1 7 0v3"/>',
+  list:'<path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/>',
+  star:'<path d="m12 3.8 2.5 5.2 5.7.8-4.1 4 1 5.7-5.1-2.7-5.1 2.7 1-5.7-4.1-4 5.7-.8z"/>',
+  pill:'<rect x="2.8" y="8" width="18.4" height="8" rx="4" transform="rotate(-45 12 12)"/><path d="m9.2 9.2 5.6 5.6"/>',
+  pin:'<path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 0 1 14 0z"/><circle cx="12" cy="10" r="2.5"/>',
+  // Actions and states
+  search:'<circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/>',
+  plus:'<path d="M12 5v14M5 12h14"/>',
+  minus:'<path d="M5 12h14"/>',
+  check:'<path d="m5 12.5 4.5 4.5L19 7"/>',
+  close:'<path d="m6 6 12 12M18 6 6 18"/>',
+  edit:'<path d="M4 20l1-4.5L16 4.5a2.1 2.1 0 0 1 3 3L8.5 19z"/><path d="m14.5 6 3 3"/>',
+  trash:'<path d="M4 6.5h16M9 6.5V4h6v2.5M6 6.5 7 20h10l1-13.5M10 10.5v6M14 10.5v6"/>',
+  arrow:'<path d="M5 12h14M13 6l6 6-6 6"/>',
+  out:'<path d="M7 17 17 7M9 7h8v8"/>',
+  up:'<path d="M12 19V5M6 11l6-6 6 6"/>',
+  down:'<path d="M12 5v14M6 13l6 6 6-6"/>',
+  rise:'<path d="M6 18 18 6M10 6h8v8"/>',
+  fall:'<path d="M6 6l12 12M10 18h8v-8"/>',
+  steady:'<path d="M4 12h16"/>',
+  chevron:'<path d="m9 5.5 6.5 6.5L9 18.5"/>',
+  back:'<path d="M15 5.5 8.5 12l6.5 6.5"/>',
+  download:'<path d="M12 4v11M7 10.5l5 5 5-5M4.5 20h15"/>',
+  info:'<circle cx="12" cy="12" r="8.5"/><path d="M12 11.5v4.5M12 8h.01"/>',
+  history:'<path d="M4 12a8 8 0 1 1 2.5 5.8M4 12V7M4 12h5"/><path d="M12 8v4.5l3 1.5"/>',
+};
+export const icon = (name, cls = '') => `<svg class="ico ${cls}" viewBox="0 0 24 24" aria-hidden="true">${ICONS[name] || ICONS.target}</svg>`;
+
+/** Symbols that older versions stored for routines. A sign the user chose stays as it is. */
+const STORED_GLYPHS = Object.freeze({ '◌':'water', '⌁':'bookopen', '∿':'activity', '↗':'moon', '○':'repeat', '◎':'target' });
+export const glyphIcon = (glyph, fallback = 'repeat') => { const text = String(glyph ?? '').trim(); return !text ? icon(fallback) : STORED_GLYPHS[text] ? icon(STORED_GLYPHS[text]) : `<span class="ico-text">${text.replace(/[&<>"']/g, sign => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[sign]))}</span>`; };

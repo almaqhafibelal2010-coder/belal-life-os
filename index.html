@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Belal Life OS — Project Infinity 18.0</title>
+  <meta name="description" content="Belal Life OS – ein persönliches Control Center für Alltag, Lernen und Entwicklung." />
+  <meta name="theme-color" content="#090D14" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <link rel="preload" href="./assets/fonts/InterVariable.woff2" as="font" type="font/woff2" crossorigin />
+  <!-- Midnight Luxury: the order of the style files matters -->
+  <link rel="stylesheet" href="./assets/css/tokens.css" />
+  <link rel="stylesheet" href="./assets/css/modules.css" />
+  <link rel="stylesheet" href="./assets/css/components.css" />
+  <link rel="stylesheet" href="./assets/css/shell.css" />
+  <link rel="stylesheet" href="./assets/css/dashboard.css" />
+  <link rel="stylesheet" href="./assets/css/studio.css" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="./assets/icon/icon-small.svg" />
+  <link rel="icon" type="image/png" sizes="48x48" href="./assets/icon/favicon-48.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/icon/apple-touch-icon.png" />
+</head>
+<body>
+  <a class="skip-link" href="#appContent">Zum Inhalt springen</a>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Hauptnavigation">
+      <button type="button" class="brand" data-page="today" aria-label="Belal Life OS, zur Startseite">
+        <img class="brand-mark" src="./assets/icon/logo-128.png" width="36" height="36" alt="" />
+        <span class="brand-type"><strong>Belal</strong><small>Life OS</small></span>
+      </button>
+      <nav class="nav-list" id="sideNav" aria-label="Bereiche"></nav>
+      <div class="sidebar-bottom">
+        <button type="button" class="nav-item" data-page="integrations" title="Daten &amp; Verbindungen"><span class="nav-ico" data-icon="database"></span><span class="nav-name">Daten &amp; Verbindungen</span></button>
+        <button type="button" class="nav-item" data-page="appearance" title="Darstellung"><span class="nav-ico" data-icon="image"></span><span class="nav-name">Darstellung</span></button>
+        <button type="button" class="nav-item" data-page="settings" title="Einstellungen"><span class="nav-ico" data-icon="settings"></span><span class="nav-name">Einstellungen</span></button>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <div class="topbar-title"><img class="brand-mark" src="./assets/icon/logo-128.png" width="36" height="36" alt="" /><strong id="crumbTitle">Heute</strong></div>
+        <div class="topbar-right">
+          <span class="local-badge" title="Deine Einträge liegen nur in diesem Browser"><i></i><span>Lokal gespeichert</span></span>
+          <button type="button" class="icon-button" id="quickAdd" aria-label="Schnell hinzufügen" title="Schnell hinzufügen"><span data-icon="plus"></span></button>
+          <button type="button" class="avatar" data-page="settings" aria-label="Profil und Einstellungen"><span data-icon="user"></span></button>
+        </div>
+      </header>
+      <div id="appContent" class="content-area" data-view="today" tabindex="-1">
+        <div class="mlx-boot" role="status" aria-label="Life OS wird geladen"><i></i><i></i><div><i></i><i></i><i></i></div><i></i></div>
+      </div>
+      <footer class="app-footer"><span>BELAL LIFE OS · PROJECT INFINITY · 18.0</span></footer>
+    </main>
+  </div>
+
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile Navigation">
+    <button type="button" class="mobile-nav-item active" data-page="today"><span data-icon="home"></span><small>Heute</small></button>
+    <button type="button" class="mobile-nav-item" data-page="planner"><span data-icon="calendar"></span><small>Kalender</small></button>
+    <button type="button" class="mobile-nav-item is-ai" data-page="ai"><span data-icon="spark"></span><small>AI</small></button>
+    <button type="button" class="mobile-nav-item" data-page="health"><span data-icon="pulse"></span><small>Health</small></button>
+    <button type="button" class="mobile-nav-item" data-page="more"><span data-icon="more"></span><small>Mehr</small></button>
+  </nav>
+  <div id="modalRoot"></div>
+  <div class="toast-region" id="toastRegion" aria-live="polite"></div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
